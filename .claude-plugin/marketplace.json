@@ -1,0 +1,7 @@
+{
+  "name": "mp-test",
+  "owner": { "name": "mp-test" },
+  "plugins": [
+    { "name": "mp-test", "source": "./plugins/mp-test", "description": "Test only: says which version is installed." }
+  ]
+}
